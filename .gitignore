@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+venv/
+agt-env/
+__pycache__/
+dist/
+build/
+out/
+target/
+src-tauri/target/
+.env
+.env.*
+*.db-wal
+*.db-shm

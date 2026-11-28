@@ -10,6 +10,10 @@ Pillow
 chromadb
 sentence-transformers
 google-generativeai
+langchain
+langgraph
+langchain-google-genai
+langchain-chroma
 transformers
 accelerate
 bitsandbytes
