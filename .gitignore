@@ -44,3 +44,11 @@ test_skills.py
 # Ignore Other Dirs
 MDta/
 Python/
+.venv/
+agt-env/
+out/
+target/
+src-tauri/target/
+.env.*
+*.db-wal
+*.db-shm
